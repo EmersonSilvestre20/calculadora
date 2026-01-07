@@ -1,12 +1,22 @@
-import UseForm from "./components/UseForm"
+import Button from "./components/Button"
+import Calculator from "./components/Calculator"
+import Card from "./components/Card"
+import Operationhistory from "./components/Operationhistory"
+import Texto from "./components/Texto"
+import CalculatorDisplay from "./components/CalculatorDisplay"
+
 
 function App() {
   return (
-    <div className="min-h-screen bg-slate-300 flex items-center justify-center p-4">
-      <div className="w-full max-w-3xl">
-        <UseForm />
-      </div>
-    </div>
+    <main className={`
+      py-28 px-4 sm:px-10
+      flex flex-col sm:flex-row gap-2 
+      items-center sm:items-stretch
+
+    `}>
+      <Calculator />
+      <Operationhistory />
+    </main>
   )
 }
 
